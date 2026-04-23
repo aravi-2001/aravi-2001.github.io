@@ -3,589 +3,103 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Aishwarya Ravi | Robotics, Vision, and ML Portfolio</title>
+    <title>Aishwarya Ravi | Projects</title>
     <meta
       name="description"
-      content="Portfolio of Aishwarya Ravi featuring robotics software, computer vision, machine learning, and trustworthy AI projects."
+      content="Project gallery for Aishwarya Ravi, grouped by robotics software, computer vision, machine learning, trustworthy AI, and C++ builds."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <div class="page-glow page-glow--left" aria-hidden="true"></div>
-    <div class="page-glow page-glow--right" aria-hidden="true"></div>
+    <div class="bg-orb bg-orb--one" aria-hidden="true"></div>
+    <div class="bg-orb bg-orb--two" aria-hidden="true"></div>
 
     <header class="site-header">
-      <a class="brand" href="#top">
-        <span class="brand-mark">AR</span>
-        <span class="brand-text">Aishwarya Ravi</span>
-      </a>
-      <nav class="site-nav" aria-label="Primary">
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#resume">Resume</a>
-        <a href="#contact">Contact</a>
+      <div class="brand-block">
+        <p class="eyebrow">Aishwarya Ravi</p>
+        <h1>Projects, grouped by what I build.</h1>
+        <p class="intro">
+          A visual project gallery across robotics software, computer vision, machine learning, trustworthy AI, and C++
+          work.
+        </p>
+      </div>
+
+      <nav class="quick-nav" aria-label="Sections">
+        <a href="#languages">Languages</a>
+        <a href="#robotics">Robotics</a>
+        <a href="#vision">Computer Vision</a>
+        <a href="#ml">Machine Learning</a>
+        <a href="#trustworthy">Trustworthy AI</a>
+        <a href="#cpp">C++ Builds</a>
       </nav>
     </header>
 
-    <main id="top">
-      <section class="hero section">
-        <div class="hero-copy">
-          <p class="eyebrow">Robotics software • computer vision • machine learning</p>
-          <h1>Building perception, planning, and autonomy systems that perform outside the lab.</h1>
-          <p class="hero-text">
-            I’m Aishwarya Ravi, a Robotics Engineer II with an M.S. from Carnegie Mellon University focused on
-            robotics and AI. My work spans real-time perception, mapping, multi-view geometry, deep learning, and
-            trustworthy autonomous systems.
-          </p>
-
-          <div class="hero-actions">
-            <a class="button button--primary" href="#projects">Explore Projects</a>
-            <a class="button button--secondary" href="assets/docs/Aishwarya_Ravi_CV.pdf" target="_blank" rel="noreferrer">Open Resume</a>
-          </div>
-
-          <div class="hero-stats">
-            <article class="stat-card">
-              <strong>20%</strong>
-              <span>Obstacle detection latency reduction in production robotics work</span>
-            </article>
-            <article class="stat-card">
-              <strong>8x</strong>
-              <span>Faster occupancy-grid generation on large 3D maps</span>
-            </article>
-            <article class="stat-card">
-              <strong>98.63%</strong>
-              <span>Test accuracy on an AutoML species-classification pipeline</span>
-            </article>
-          </div>
+    <main class="page-shell">
+      <section class="languages-panel" id="languages">
+        <div class="panel-heading">
+          <p class="eyebrow">Coding Languages</p>
+          <h2>Languages I use</h2>
         </div>
-
-        <aside class="hero-panel">
-          <div class="panel-chip">Current focus</div>
-          <h2>What I like building</h2>
-          <div class="focus-list">
-            <div>
-              <span>Perception pipelines</span>
-              <p>LiDAR clustering, YOLO tracking, stereo depth, and multi-sensor safety systems.</p>
-            </div>
-            <div>
-              <span>Autonomy and planning</span>
-              <p>Path planning, model-based RL, mapping, and motion reasoning in real environments.</p>
-            </div>
-            <div>
-              <span>Applied ML research</span>
-              <p>Generative models, adversarial robustness, AutoML, and data-driven prediction systems.</p>
-            </div>
-          </div>
-
-          <div class="signal-grid">
-            <div>
-              <span>Based in</span>
-              <strong>Pune, India</strong>
-            </div>
-            <div>
-              <span>Education</span>
-              <strong>CMU, M.S. Robotics + AI</strong>
-            </div>
-            <div>
-              <span>GitHub</span>
-              <strong>@aravi-2001</strong>
-            </div>
-            <div>
-              <span>Interests</span>
-              <strong>Perception, mapping, trustworthy AI</strong>
-            </div>
-          </div>
-        </aside>
-      </section>
-
-      <section class="section" id="projects">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">Selected work</p>
-            <h2>Projects grouped by domain</h2>
-          </div>
-          <p class="section-note"><span id="project-count">11</span> showcase projects</p>
-        </div>
-
-        <div class="filter-bar" role="toolbar" aria-label="Project filters">
-          <button class="filter-btn is-active" data-filter="all" type="button">All</button>
-          <button class="filter-btn" data-filter="robotics" type="button">Robotics Software</button>
-          <button class="filter-btn" data-filter="vision" type="button">Computer Vision</button>
-          <button class="filter-btn" data-filter="ml" type="button">Machine Learning</button>
-          <button class="filter-btn" data-filter="trustworthy" type="button">Trustworthy AI</button>
-          <button class="filter-btn" data-filter="cpp" type="button">C++ Systems</button>
-        </div>
-
-        <div class="projects-grid">
-          <article class="project-card" data-tags="robotics vision ml">
-            <div class="project-media">
-              <img src="assets/projects/yolo-tracking.jpg" alt="YOLOv8 ByteTrack multi-object tracking result" />
-            </div>
-            <div class="project-body">
-              <div class="badge-row">
-                <span>Computer Vision</span>
-                <span>Real-Time Perception</span>
-              </div>
-              <h3>YOLOv8 + ByteTrack Object Detection &amp; Tracking</h3>
-              <p>
-                Real-time multi-object detection and re-identification across frames with persistent IDs, HUD overlays,
-                webcam/video support, and RTSP-ready inference.
-              </p>
-              <ul class="project-points">
-                <li>Persistent track IDs through short occlusions</li>
-                <li>CPU-tested pipeline with clean deployment ergonomics</li>
-              </ul>
-              <div class="tech-row">
-                <span>Python</span>
-                <span>YOLOv8</span>
-                <span>ByteTrack</span>
-                <span>OpenCV</span>
-              </div>
-              <div class="link-row">
-                <a href="https://github.com/aravi-2001/object-detection-and-tracking" target="_blank" rel="noreferrer">GitHub Repo</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card" data-tags="robotics vision cpp">
-            <div class="project-media">
-              <img src="assets/projects/lidar-clustering.png" alt="LiDAR clustering and 3D obstacle detection result" />
-            </div>
-            <div class="project-body">
-              <div class="badge-row">
-                <span>Robotics Software</span>
-                <span>3D Perception</span>
-              </div>
-              <h3>LiDAR Obstacle Detection &amp; Clustering</h3>
-              <p>
-                A C++17 point-cloud pipeline that removes the ground with RANSAC, clusters obstacles, and outputs 3D
-                bounding boxes for downstream autonomy stacks.
-              </p>
-              <ul class="project-points">
-                <li>10 obstacles segmented in a sample scene in 68 ms on CPU</li>
-                <li>PCL-based workflow with visualization-ready outputs</li>
-              </ul>
-              <div class="tech-row">
-                <span>C++17</span>
-                <span>PCL</span>
-                <span>RANSAC</span>
-                <span>Open3D</span>
-              </div>
-              <div class="link-row">
-                <a href="https://github.com/aravi-2001/lidar-obstacle-detection" target="_blank" rel="noreferrer">GitHub Repo</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card" data-tags="robotics cpp">
-            <div class="project-media">
-              <img src="assets/projects/robot-path-planner.gif" alt="Robot path planner visualizer showing RRT-Connect" />
-            </div>
-            <div class="project-body">
-              <div class="badge-row">
-                <span>Robotics Software</span>
-                <span>Planning</span>
-              </div>
-              <h3>Robot Path Planner Visualizer</h3>
-              <p>
-                Interactive C++ and OpenGL planning sandbox comparing Dijkstra, A*, Weighted A*, RRT, RRT*, and
-                RRT-Connect on the same obstacle field.
-              </p>
-              <ul class="project-points">
-                <li>Combines grid-based and sampling-based planning families</li>
-                <li>Built for interactive algorithm comparison and visual intuition</li>
-              </ul>
-              <div class="tech-row">
-                <span>C++</span>
-                <span>OpenGL</span>
-                <span>RRT</span>
-                <span>A*</span>
-              </div>
-              <div class="link-row">
-                <a href="https://github.com/aravi-2001/robot-path-planner" target="_blank" rel="noreferrer">GitHub Repo</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card" data-tags="vision robotics">
-            <div class="project-media">
-              <img src="assets/projects/3d-reconstruction.png" alt="3D structure from motion reconstruction output" />
-            </div>
-            <div class="project-body">
-              <div class="badge-row">
-                <span>Computer Vision</span>
-                <span>Multi-View Geometry</span>
-              </div>
-              <h3>3D Reconstruction from Structure from Motion</h3>
-              <p>
-                Full SfM pipeline covering fundamental matrix estimation, essential matrix decomposition, triangulation,
-                RANSAC outlier rejection, and multi-view point-cloud recovery.
-              </p>
-              <ul class="project-points">
-                <li>Implements both seven-point and eight-point formulations</li>
-                <li>Includes stereo and multi-camera sequence reconstruction</li>
-              </ul>
-              <div class="tech-row">
-                <span>Python</span>
-                <span>SVD</span>
-                <span>RANSAC</span>
-                <span>Geometry</span>
-              </div>
-              <div class="link-row">
-                <a href="https://github.com/aravi-2001/3d-reconstruction" target="_blank" rel="noreferrer">GitHub Repo</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card" data-tags="vision">
-            <div class="project-media">
-              <img src="assets/projects/homography-ar.png" alt="Panorama result from homography estimation project" />
-            </div>
-            <div class="project-body">
-              <div class="badge-row">
-                <span>Computer Vision</span>
-                <span>AR / VR</span>
-              </div>
-              <h3>Homography Estimation &amp; Augmented Reality</h3>
-              <p>
-                Feature matching, robust homography recovery, panorama stitching, and planar AR overlays using SIFT,
-                BRIEF, and RANSAC.
-              </p>
-              <ul class="project-points">
-                <li>Book-cover replacement and panorama stitching demos</li>
-                <li>Includes BRIEF rotation-sensitivity analysis</li>
-              </ul>
-              <div class="tech-row">
-                <span>OpenCV</span>
-                <span>SIFT</span>
-                <span>BRIEF</span>
-                <span>RANSAC</span>
-              </div>
-              <div class="link-row">
-                <a href="https://github.com/aravi-2001/homography-augmented-reality" target="_blank" rel="noreferrer">GitHub Repo</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card" data-tags="ml vision">
-            <div class="project-media project-media--abstract">
-              <div class="abstract-panel">
-                <span>GAN</span>
-                <span>VAE</span>
-                <span>Latent Space</span>
-              </div>
-            </div>
-            <div class="project-body">
-              <div class="badge-row">
-                <span>Machine Learning</span>
-                <span>Generative Models</span>
-              </div>
-              <h3>Generative Models: GAN &amp; VAE</h3>
-              <p>
-                PyTorch implementations of DCGAN and VAE models for image synthesis and latent-space learning, with FID
-                evaluation and configurable training workflows.
-              </p>
-              <ul class="project-points">
-                <li>Adversarial and variational training pipelines in one project</li>
-                <li>Focused on clean architecture and reproducible experiments</li>
-              </ul>
-              <div class="tech-row">
-                <span>PyTorch</span>
-                <span>DCGAN</span>
-                <span>VAE</span>
-                <span>FID</span>
-              </div>
-              <div class="link-row">
-                <a href="https://github.com/aravi-2001/gan-vae" target="_blank" rel="noreferrer">GitHub Repo</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card" data-tags="robotics ml trustworthy">
-            <div class="project-media">
-              <img src="assets/projects/rl-parking.png" alt="Comparison plot for model-based reinforcement learning car parking project" />
-            </div>
-            <div class="project-body">
-              <div class="badge-row">
-                <span>Robotics Software</span>
-                <span>Reinforcement Learning</span>
-              </div>
-              <h3>Model-Based RL for Autonomous Car Parking</h3>
-              <p>
-                Learns dynamics models for the parking task and uses Cross-Entropy Method planning for data-efficient,
-                goal-conditioned control in simulation.
-              </p>
-              <ul class="project-points">
-                <li>Neural dynamics model planned about 266x faster than the GP baseline</li>
-                <li>Combines model learning, uncertainty tradeoffs, and MPC-style control</li>
-              </ul>
-              <div class="tech-row">
-                <span>PyTorch</span>
-                <span>gpytorch</span>
-                <span>CEM</span>
-                <span>highway-env</span>
-              </div>
-              <div class="link-row">
-                <a href="https://github.com/aravi-2001/mbrl-car-parking" target="_blank" rel="noreferrer">GitHub Repo</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card" data-tags="ml vision trustworthy">
-            <div class="project-media">
-              <img src="assets/projects/adversarial-street-signs.png" alt="Adversarial attack comparison on a street sign classifier" />
-            </div>
-            <div class="project-body">
-              <div class="badge-row">
-                <span>Trustworthy AI</span>
-                <span>Adversarial ML</span>
-              </div>
-              <h3>Adversarial Attacks on Street Signs</h3>
-              <p>
-                Demonstrates FGM and PGD attacks against a ResNet-18 classifier, with visualization and robustness
-                estimation techniques for understanding model vulnerability.
-              </p>
-              <ul class="project-points">
-                <li>PGD forced a targeted misclassification with 100% confidence</li>
-                <li>Includes saliency maps and importance-sampling analysis</li>
-              </ul>
-              <div class="tech-row">
-                <span>PyTorch</span>
-                <span>ResNet-18</span>
-                <span>PGD</span>
-                <span>Saliency Maps</span>
-              </div>
-              <div class="link-row">
-                <a href="https://github.com/aravi-2001/adversarial-attacks-street-signs" target="_blank" rel="noreferrer">GitHub Repo</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card" data-tags="ml">
-            <div class="project-media">
-              <img src="assets/projects/palmer-penguins.png" alt="Palmer Penguins AutoML classification results" />
-            </div>
-            <div class="project-body">
-              <div class="badge-row">
-                <span>Machine Learning</span>
-                <span>AutoML</span>
-              </div>
-              <h3>Palmer Penguins Classification with PyCaret &amp; AutoKeras</h3>
-              <p>
-                Multi-class species classification pipeline comparing classical AutoML and neural architecture search,
-                paired with a lightweight Gradio predictor.
-              </p>
-              <ul class="project-points">
-                <li>98.63% held-out test accuracy</li>
-                <li>Model comparison across 14+ candidate learners</li>
-              </ul>
-              <div class="tech-row">
-                <span>PyCaret</span>
-                <span>AutoKeras</span>
-                <span>Gradio</span>
-                <span>scikit-learn</span>
-              </div>
-              <div class="link-row">
-                <a href="https://github.com/aravi-2001/penguin-species-classifier" target="_blank" rel="noreferrer">GitHub Repo</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card" data-tags="ml">
-            <div class="project-media">
-              <img src="assets/projects/tennis-prediction.png" alt="Tennis match outcome prediction results" />
-            </div>
-            <div class="project-body">
-              <div class="badge-row">
-                <span>Machine Learning</span>
-                <span>Sports Analytics</span>
-              </div>
-              <h3>Tennis Match Outcome Prediction</h3>
-              <p>
-                Predicts ATP match outcomes using player form, surface-specific performance, head-to-head history, and
-                time-decayed feature engineering over 92,000+ matches.
-              </p>
-              <ul class="project-points">
-                <li>Surface-aware modeling and GOAT matchup analysis</li>
-                <li>Benchmarked logistic regression, SVM, GDA, and random forests</li>
-              </ul>
-              <div class="tech-row">
-                <span>Python</span>
-                <span>scikit-learn</span>
-                <span>Feature Engineering</span>
-                <span>Analytics</span>
-              </div>
-              <div class="link-row">
-                <a href="https://github.com/aravi-2001/tennis-match-predictor" target="_blank" rel="noreferrer">GitHub Repo</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card" data-tags="ml">
-            <div class="project-media">
-              <img src="assets/projects/movie-snack.png" alt="Movie and snack recommendation system sample output" />
-            </div>
-            <div class="project-body">
-              <div class="badge-row">
-                <span>Machine Learning</span>
-                <span>Recommendation</span>
-              </div>
-              <h3>Movie + Snack Recommendation System</h3>
-              <p>
-                A recommendation experiment that pairs movies with snacks using genre, preference, spice level, and
-                preparation-time features through a PyCaret-based AutoML workflow.
-              </p>
-              <ul class="project-points">
-                <li>Fun recommender framing with an end-to-end dataset pipeline</li>
-                <li>Built and demonstrated in a Colab-friendly workflow</li>
-              </ul>
-              <div class="tech-row">
-                <span>PyCaret</span>
-                <span>NumPy</span>
-                <span>CSV Data</span>
-                <span>Colab</span>
-              </div>
-              <div class="link-row">
-                <a href="https://github.com/aravi-2001/movie-snack-recommender" target="_blank" rel="noreferrer">GitHub Repo</a>
-              </div>
-            </div>
-          </article>
+        <div class="language-pills">
+          <span>Python</span>
+          <span>C++</span>
+          <span>C</span>
+          <span>Java</span>
+          <span>OpenGL</span>
         </div>
       </section>
 
-      <section class="section" id="experience">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">Professional work</p>
-            <h2>Experience that informs the portfolio</h2>
-          </div>
+      <section class="category-panel panel-robotics" id="robotics">
+        <div class="panel-heading">
+          <p class="eyebrow">Category 01</p>
+          <h2>Robotics Software</h2>
+          <p>Mapping, planning, perception, and autonomy projects built for simulation and real-world deployment.</p>
         </div>
-
-        <div class="experience-grid">
-          <article class="experience-card">
-            <span class="experience-time">Apr 2025 - Present</span>
-            <h3>Peppermint Robotics</h3>
-            <p class="experience-role">Robotics Engineer II</p>
-            <p>
-              Built production robotics features including multi-sensor collision detection and 3D-map-to-occupancy-grid
-              generation pipelines tuned for real-world deployment.
-            </p>
-          </article>
-          <article class="experience-card">
-            <span class="experience-time">Jan 2023 - May 2024</span>
-            <h3>Valor Robotics</h3>
-            <p class="experience-role">Research Engineer II, Computer Vision and AI</p>
-            <p>
-              Worked on segmentation, gesture-driven UAV control, Dense Prediction Transformer pipelines, and CUDA stereo
-              depth acceleration for perception systems.
-            </p>
-          </article>
-          <article class="experience-card">
-            <span class="experience-time">May 2022 - Aug 2022</span>
-            <h3>CONXAI Technologies</h3>
-            <p class="experience-role">Deep Learning Intern</p>
-            <p>
-              Trained and deployed Faster R-CNN attribute models and benchmarked graph-neural-network-based tracking on
-              KITTI-style object association tasks.
-            </p>
-          </article>
-        </div>
+        <div class="projects-grid" id="robotics-grid"></div>
       </section>
 
-      <section class="section archive-section">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">Additional coursework</p>
-            <h2>More projects in the archive</h2>
-          </div>
+      <section class="category-panel panel-vision" id="vision">
+        <div class="panel-heading">
+          <p class="eyebrow">Category 02</p>
+          <h2>Computer Vision</h2>
+          <p>Tracking, 3D geometry, reconstruction, scene understanding, and classical vision systems.</p>
         </div>
-
-        <div class="archive-grid">
-          <article>
-            <h3>Lucas-Kanade Object Tracking</h3>
-            <p>
-              Optical-flow-based tracking with template correction across sequences and motion regimes.
-              <a href="https://github.com/aravi-2001/lucas-kanade-tracking" target="_blank" rel="noreferrer">View repo</a>
-            </p>
-          </article>
-          <article>
-            <h3>Weakly Supervised Object Localization</h3>
-            <p>
-              WSDDN-based object localization without dense bounding-box supervision.
-              <a href="https://github.com/aravi-2001/weakly-supervised-localization" target="_blank" rel="noreferrer">View repo</a>
-            </p>
-          </article>
-          <article>
-            <h3>Bag of Visual Words + Spatial Pyramid Matching</h3>
-            <p>
-              Scene classification pipeline using handcrafted features and multi-scale histogram encoding.
-              <a href="https://github.com/aravi-2001/visual-words-scene-recognition" target="_blank" rel="noreferrer">View repo</a>
-            </p>
-          </article>
-          <article>
-            <h3>Photometric Stereo</h3>
-            <p>
-              Surface normal and albedo recovery from illumination variation and integrability constraints.
-              <a href="https://github.com/aravi-2001/photometric-stereo" target="_blank" rel="noreferrer">View repo</a>
-            </p>
-          </article>
-          <article>
-            <h3>Neural Networks for Recognition</h3>
-            <p>
-              Recognition systems implemented from scratch to understand core training dynamics and representation learning.
-              <a href="https://github.com/aravi-2001/neural-networks-from-scratch" target="_blank" rel="noreferrer">View repo</a>
-            </p>
-          </article>
-          <article>
-            <h3>Amazon Review Sentiment Analysis</h3>
-            <p>
-              Review scraping and VADER-based sentiment analysis for extracting actionable product feedback.
-              <a href="https://github.com/aravi-2001/amazon-review-sentiment-analysis" target="_blank" rel="noreferrer">View repo</a>
-            </p>
-          </article>
-          <article>
-            <h3>Minesweeper in C++ / SDL2</h3>
-            <p>
-              Classic game rebuilt with generated runtime graphics and audio.
-              <a href="https://github.com/aravi-2001/minesweeper" target="_blank" rel="noreferrer">View repo</a>
-            </p>
-          </article>
-        </div>
+        <div class="projects-grid" id="vision-grid"></div>
       </section>
 
-      <section class="section resume-section" id="resume">
-        <div class="resume-card">
-          <div>
-            <p class="eyebrow">Resume</p>
-            <h2>Keep the portfolio and CV together</h2>
-            <p>
-              Download the latest CV for a condensed view of education, technical stack, production robotics work, and
-              research-oriented project highlights.
-            </p>
-          </div>
-          <a class="button button--primary" href="assets/docs/Aishwarya_Ravi_CV.pdf" target="_blank" rel="noreferrer">Download CV</a>
+      <section class="category-panel panel-ml" id="ml">
+        <div class="panel-heading">
+          <p class="eyebrow">Category 03</p>
+          <h2>Machine Learning</h2>
+          <p>Applied ML, AutoML, recommender systems, prediction pipelines, and NLP-oriented analysis.</p>
         </div>
+        <div class="projects-grid" id="ml-grid"></div>
+      </section>
+
+      <section class="category-panel panel-trustworthy" id="trustworthy">
+        <div class="panel-heading">
+          <p class="eyebrow">Category 04</p>
+          <h2>Trustworthy AI</h2>
+          <p>Robustness, adversarial learning, and safe decision-making for autonomous and perception systems.</p>
+        </div>
+        <div class="projects-grid" id="trustworthy-grid"></div>
+      </section>
+
+      <section class="category-panel panel-cpp" id="cpp">
+        <div class="panel-heading">
+          <p class="eyebrow">Category 05</p>
+          <h2>C++ Builds</h2>
+          <p>Interactive C++ projects with graphics, systems programming, and real-time behavior.</p>
+        </div>
+        <div class="projects-grid" id="cpp-grid"></div>
       </section>
     </main>
-
-    <footer class="site-footer section" id="contact">
-      <div>
-        <p class="eyebrow">Contact</p>
-        <h2>Let’s build dependable autonomy systems.</h2>
-      </div>
-      <div class="footer-links">
-        <a href="mailto:aishwaryaravi2001@gmail.com">aishwaryaravi2001@gmail.com</a>
-        <a href="https://github.com/aravi-2001" target="_blank" rel="noreferrer">GitHub</a>
-        <a href="https://linkedin.com/in/aishwaryaravii" target="_blank" rel="noreferrer">LinkedIn</a>
-      </div>
-      <p class="footer-note">Built as a static site for GitHub Pages.</p>
-    </footer>
 
     <script src="app.js"></script>
   </body>
